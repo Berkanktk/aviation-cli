@@ -37,17 +37,24 @@ func LoadAirports() error {
 	if err := json.Unmarshal(data.AirportsJSON, &raw); err != nil {
 		return fmt.Errorf("parsing embedded airports dataset: %w", err)
 	}
-	allAirports = raw
 	byIATA = make(map[string]Airport, len(raw))
 	byICAO = make(map[string]Airport, len(raw))
-	for _, a := range raw {
-		if a.IATA != "" && a.IATA != "\\N" {
+	for i, a := range raw {
+		if a.IATA == "\\N" {
+			raw[i].IATA = ""
+		}
+		if a.ICAO == "\\N" {
+			raw[i].ICAO = ""
+		}
+		a = raw[i]
+		if a.IATA != "" {
 			byIATA[strings.ToUpper(a.IATA)] = a
 		}
-		if a.ICAO != "" && a.ICAO != "\\N" {
+		if a.ICAO != "" {
 			byICAO[strings.ToUpper(a.ICAO)] = a
 		}
 	}
+	allAirports = raw
 	return nil
 }
 
