@@ -313,16 +313,73 @@ func printAircraftTable(aircraft []aviation.Aircraft) {
 	tw.Flush()
 }
 
+// comparisonRow holds both the plain (uncolored) text used to compute column widths and the
+// styled text actually printed — needed because printComparison colors only the winning side
+// per metric, so a column's ANSI overhead isn't constant across rows and text/tabwriter's
+// width math (which counts escape codes as visible characters) would misalign it.
+type comparisonRow struct {
+	label           string
+	aPlain, aStyled string
+	bPlain, bStyled string
+}
+
 func printComparison(a, b aviation.Aircraft) {
 	c := ui.New()
-	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
-	fmt.Fprintf(tw, "\t%s\t%s\n", c.Bold(a.FullName()), c.Bold(b.FullName()))
-	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Class"), c.Badge(orNA(a.AircraftClass)), c.Badge(orNA(b.AircraftClass)))
-	fmt.Fprintf(tw, "%s\t%d x %s\t%d x %s\n", c.Dim("Engines"), a.Engines.Count, orNA(a.Engines.Type), b.Engines.Count, orNA(b.Engines.Type))
-	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Capacity"), intOrNA(a.PassengerCapacity), intOrNA(b.PassengerCapacity))
-	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Range"), rangeStr(a.Range), rangeStr(b.Range))
-	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Cruise speed"), speedStr(a.MaxSpeed), speedStr(b.MaxSpeed))
-	tw.Flush()
+	classA, classB := orNA(a.AircraftClass), orNA(b.AircraftClass)
+	engA := fmt.Sprintf("%d x %s", a.Engines.Count, orNA(a.Engines.Type))
+	engB := fmt.Sprintf("%d x %s", b.Engines.Count, orNA(b.Engines.Type))
+	capA, capB := intOrNA(a.PassengerCapacity), intOrNA(b.PassengerCapacity)
+	rangeA, rangeB := rangeStr(a.Range), rangeStr(b.Range)
+	speedA, speedB := speedStr(a.MaxSpeed), speedStr(b.MaxSpeed)
+	capAStyled, capBStyled := highlightInt(c, a.PassengerCapacity, b.PassengerCapacity, capA, capB)
+	rangeAStyled, rangeBStyled := highlightFloat(c, a.Range.Kilometers, b.Range.Kilometers, rangeA, rangeB)
+	speedAStyled, speedBStyled := highlightFloat(c, a.MaxSpeed.KmH, b.MaxSpeed.KmH, speedA, speedB)
+
+	rows := []comparisonRow{
+		{"", a.FullName(), c.Bold(a.FullName()), b.FullName(), c.Bold(b.FullName())},
+		{"Class", classA, c.Badge(classA), classB, c.Badge(classB)},
+		{"Engines", engA, engA, engB, engB},
+		{"Capacity", capA, capAStyled, capB, capBStyled},
+		{"Range", rangeA, rangeAStyled, rangeB, rangeBStyled},
+		{"Cruise speed", speedA, speedAStyled, speedB, speedBStyled},
+	}
+
+	labelW, aW := 0, 0
+	for _, r := range rows {
+		labelW = max(labelW, len(r.label))
+		aW = max(aW, len(r.aPlain))
+	}
+
+	for _, r := range rows {
+		fmt.Printf("%s%s  %s%s  %s\n",
+			c.Dim(r.label), strings.Repeat(" ", labelW-len(r.label)),
+			r.aStyled, strings.Repeat(" ", aW-len(r.aPlain)),
+			r.bStyled)
+	}
+}
+
+// highlightInt bolds+greens whichever of two optional int values is larger, leaving both plain
+// if either is missing or they're equal.
+func highlightInt(c ui.Colorizer, aVal, bVal *int, aStr, bStr string) (string, string) {
+	if aVal == nil || bVal == nil || *aVal == *bVal {
+		return aStr, bStr
+	}
+	if *aVal > *bVal {
+		return c.BoldGreen(aStr), bStr
+	}
+	return aStr, c.BoldGreen(bStr)
+}
+
+// highlightFloat bolds+greens whichever of two optional float64 values is larger, leaving both
+// plain if either is missing or they're equal.
+func highlightFloat(c ui.Colorizer, aVal, bVal *float64, aStr, bStr string) (string, string) {
+	if aVal == nil || bVal == nil || *aVal == *bVal {
+		return aStr, bStr
+	}
+	if *aVal > *bVal {
+		return c.BoldGreen(aStr), bStr
+	}
+	return aStr, c.BoldGreen(bStr)
 }
 
 func printAirport(a aviation.Airport) {
