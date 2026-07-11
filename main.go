@@ -7,8 +7,10 @@ import (
 	"fmt"
 	"os"
 	"strings"
+	"text/tabwriter"
 
 	"github.com/berkanktk/aviation-cli/internal/aviation"
+	"github.com/berkanktk/aviation-cli/internal/ui"
 )
 
 var version = "dev"
@@ -138,15 +140,12 @@ func cmdRange(args []string) error {
 		return err
 	}
 
+	c := ui.New()
 	if ac.Range.Kilometers == nil {
-		fmt.Printf("%s has no published range figure in this dataset.\n", ac.FullName())
+		fmt.Printf("%s has no published range figure in this dataset.\n", c.Bold(ac.FullName()))
 		return nil
 	}
-	fmt.Printf("%s range: %.0f km", ac.FullName(), *ac.Range.Kilometers)
-	if ac.Range.NauticalMiles != nil {
-		fmt.Printf(" (%.0f nm)", *ac.Range.NauticalMiles)
-	}
-	fmt.Println()
+	fmt.Printf("%s range: %s\n", c.Bold(ac.FullName()), c.BoldGreen(rangeStr(ac.Range)))
 
 	if *from == "" {
 		return nil
@@ -157,19 +156,21 @@ func cmdRange(args []string) error {
 		return fmt.Errorf("no airport with code %q", *from)
 	}
 	reachable := aviation.AirportsWithinKm(origin, *ac.Range.Kilometers)
-	fmt.Printf("\n%d airport(s) reachable nonstop from %s (%s):\n", len(reachable), origin.Name, strings.ToUpper(*from))
+	fmt.Printf("\n%s\n", c.Bold(fmt.Sprintf("%d airport(s) reachable nonstop from %s (%s)", len(reachable), origin.Name, strings.ToUpper(*from))))
 	limit := 25
+	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
 	for i, r := range reachable {
 		if i >= limit {
-			fmt.Printf("... and %d more\n", len(reachable)-limit)
+			fmt.Fprintf(tw, "%s\n", c.Dim(fmt.Sprintf("... and %d more", len(reachable)-limit)))
 			break
 		}
 		code := r.Airport.IATA
 		if code == "" {
 			code = r.Airport.ICAO
 		}
-		fmt.Printf("  %-4s %-30s %6.0f km\n", orNA(code), r.Airport.Name, r.DistanceKm)
+		fmt.Fprintf(tw, "  %s\t%s\t%s\n", c.Cyan(orNA(code)), r.Airport.Name, c.Dim(fmt.Sprintf("%.0f km", r.DistanceKm)))
 	}
+	tw.Flush()
 	return nil
 }
 
@@ -199,8 +200,12 @@ func cmdDistance(args []string) error {
 	}
 	km := aviation.DistanceKm(a, b)
 	nm := km / 1.852
-	fmt.Printf("%s (%s) -> %s (%s)\n", a.Name, args[0], b.Name, args[1])
-	fmt.Printf("%.0f km (%.0f nm)\n", km, nm)
+	c := ui.New()
+	fmt.Printf("%s %s %s %s %s\n",
+		c.Bold(a.Name), c.Dim("("+orNA(a.IATA)+")"),
+		c.Dim("->"),
+		c.Bold(b.Name), c.Dim("("+orNA(b.IATA)+")"))
+	fmt.Printf("%s\n", c.BoldGreen(fmt.Sprintf("%.0f km (%.0f nm)", km, nm)))
 	return nil
 }
 
@@ -223,42 +228,40 @@ func resolveOne(query string) (aviation.Aircraft, error) {
 }
 
 func printAircraft(a aviation.Aircraft) {
-	fmt.Printf("%s (%s)\n", a.FullName(), a.ICAO)
-	fmt.Printf("Class:     %s\n", orNA(a.AircraftClass))
-	fmt.Printf("Engines:   %d x %s\n", a.Engines.Count, orNA(a.Engines.Type))
-	fmt.Printf("Capacity:  %s passengers\n", intOrNA(a.PassengerCapacity))
-	fmt.Printf("Range:     %s\n", rangeStr(a.Range))
-	fmt.Printf("Cruise:    %s\n", speedStr(a.MaxSpeed))
+	c := ui.New()
+	fmt.Printf("%s %s\n", c.Bold(a.FullName()), c.Dim("("+a.ICAO+")"))
+	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
+	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Class:"), c.Badge(orNA(a.AircraftClass)))
+	fmt.Fprintf(tw, "%s\t%d x %s\n", c.Dim("Engines:"), a.Engines.Count, orNA(a.Engines.Type))
+	fmt.Fprintf(tw, "%s\t%s passengers\n", c.Dim("Capacity:"), intOrNA(a.PassengerCapacity))
+	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Range:"), c.BoldGreen(rangeStr(a.Range)))
+	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Cruise:"), speedStr(a.MaxSpeed))
 	if a.Source != "" {
-		fmt.Printf("Source:    %s\n", a.Source)
+		fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Source:"), c.Dim(a.Source))
 	}
+	tw.Flush()
 }
 
 func printComparison(a, b aviation.Aircraft) {
-	rows := [][3]string{
-		{"", a.FullName(), b.FullName()},
-		{"Class", orNA(a.AircraftClass), orNA(b.AircraftClass)},
-		{"Engines", fmt.Sprintf("%d x %s", a.Engines.Count, orNA(a.Engines.Type)), fmt.Sprintf("%d x %s", b.Engines.Count, orNA(b.Engines.Type))},
-		{"Capacity", intOrNA(a.PassengerCapacity), intOrNA(b.PassengerCapacity)},
-		{"Range", rangeStr(a.Range), rangeStr(b.Range)},
-		{"Cruise speed", speedStr(a.MaxSpeed), speedStr(b.MaxSpeed)},
-	}
-	w2 := len(rows[0][1])
-	for _, r := range rows {
-		if len(r[2]) > w2 {
-			w2 = len(r[2])
-		}
-	}
-	for _, r := range rows {
-		fmt.Printf("%-14s %-*s %s\n", r[0], w2+2, r[1], r[2])
-	}
+	c := ui.New()
+	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
+	fmt.Fprintf(tw, "\t%s\t%s\n", c.Bold(a.FullName()), c.Bold(b.FullName()))
+	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Class"), c.Badge(orNA(a.AircraftClass)), c.Badge(orNA(b.AircraftClass)))
+	fmt.Fprintf(tw, "%s\t%d x %s\t%d x %s\n", c.Dim("Engines"), a.Engines.Count, orNA(a.Engines.Type), b.Engines.Count, orNA(b.Engines.Type))
+	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Capacity"), intOrNA(a.PassengerCapacity), intOrNA(b.PassengerCapacity))
+	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Range"), rangeStr(a.Range), rangeStr(b.Range))
+	fmt.Fprintf(tw, "%s\t%s\t%s\n", c.Dim("Cruise speed"), speedStr(a.MaxSpeed), speedStr(b.MaxSpeed))
+	tw.Flush()
 }
 
 func printAirport(a aviation.Airport) {
-	fmt.Printf("%s (%s/%s)\n", a.Name, orNA(a.IATA), orNA(a.ICAO))
-	fmt.Printf("City:      %s\n", a.City)
-	fmt.Printf("Country:   %s\n", a.Country)
-	fmt.Printf("Location:  %.4f, %.4f\n", a.Latitude, a.Longitude)
+	c := ui.New()
+	fmt.Printf("%s %s\n", c.Bold(a.Name), c.Dim(fmt.Sprintf("(%s/%s)", orNA(a.IATA), orNA(a.ICAO))))
+	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
+	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("City:"), a.City)
+	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Country:"), c.Badge(a.Country))
+	fmt.Fprintf(tw, "%s\t%.4f, %.4f\n", c.Dim("Location:"), a.Latitude, a.Longitude)
+	tw.Flush()
 }
 
 func rangeStr(r aviation.Range) string {
