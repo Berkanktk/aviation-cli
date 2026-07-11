@@ -2,7 +2,7 @@
 
 Offline commercial aircraft specs, airport lookup, and great-circle distance
 calculator. 165 commercial aircraft and 7,698 airports are embedded in the
-binary — no network access or API key required.
+binary, so no network access or API key is required.
 
 ## Install
 
@@ -25,8 +25,8 @@ aviation stats                      # dataset overview: aircraft + airport count
 
 Aircraft lookups match by model name (e.g. `"787-9"`), full name (e.g.
 `"BOEING 787-9 Dreamliner"`), or ICAO type code (e.g. `B789`). Ambiguous
-queries list all matching aircraft instead of guessing — or run `aviation
-search <query>` for the same matches as a browsable table.
+queries list all matching aircraft instead of guessing, or you can run
+`aviation search <query>` for the same matches as a browsable table.
 
 Airport lookups accept IATA (3-letter) or ICAO (4-letter) codes.
 
@@ -38,7 +38,7 @@ drops to plain text automatically when piped, redirected, or when
 ## Data
 
 Datasets live at `internal/data/aircraft.json` and `internal/data/airports.json`,
-embedded at build time via `go:embed` — no bundled runtime dependency, no
+embedded at build time via `go:embed`: no bundled runtime dependency, no
 network fetch.
 
 ## Development
