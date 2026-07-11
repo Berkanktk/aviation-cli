@@ -113,3 +113,33 @@ func FindAircraft(query string) []Aircraft {
 	sort.Slice(partial, func(i, j int) bool { return partial[i].FullName() < partial[j].FullName() })
 	return partial
 }
+
+// CountEntry is a single labeled count, e.g. a manufacturer name and how many aircraft it makes.
+type CountEntry struct {
+	Name  string
+	Count int
+}
+
+// CountByManufacturer returns how many aircraft each manufacturer has in the dataset, ranked by
+// count descending.
+func CountByManufacturer() []CountEntry {
+	counts := map[string]int{}
+	for _, a := range allAircraft {
+		counts[a.Manufacturer]++
+	}
+	return sortCounts(counts)
+}
+
+func sortCounts(counts map[string]int) []CountEntry {
+	out := make([]CountEntry, 0, len(counts))
+	for k, v := range counts {
+		out = append(out, CountEntry{Name: k, Count: v})
+	}
+	sort.Slice(out, func(i, j int) bool {
+		if out[i].Count != out[j].Count {
+			return out[i].Count > out[j].Count
+		}
+		return out[i].Name < out[j].Name
+	})
+	return out
+}

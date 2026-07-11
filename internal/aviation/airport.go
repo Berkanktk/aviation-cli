@@ -114,3 +114,21 @@ type AirportDistance struct {
 	Airport    Airport
 	DistanceKm float64
 }
+
+// TotalAirports returns the number of airports in the dataset.
+func TotalAirports() int {
+	return len(allAirports)
+}
+
+// CountByCountry returns how many airports each country has in the dataset, ranked by count
+// descending.
+func CountByCountry() []CountEntry {
+	counts := map[string]int{}
+	for _, a := range allAirports {
+		if a.Country == "" {
+			continue
+		}
+		counts[a.Country]++
+	}
+	return sortCounts(counts)
+}

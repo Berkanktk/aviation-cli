@@ -45,11 +45,22 @@ func run(args []string) error {
 			return err
 		}
 		return cmdAircraft(rest)
+	case "search":
+		if err := aviation.LoadAircraft(); err != nil {
+			return err
+		}
+		return cmdSearch(rest)
 	case "compare":
 		if err := aviation.LoadAircraft(); err != nil {
 			return err
 		}
 		return cmdCompare(rest)
+	case "manufacturers":
+		if err := aviation.LoadAircraft(); err != nil {
+			return err
+		}
+		printBarChart(ui.New(), aviation.CountByManufacturer())
+		return nil
 	case "range":
 		if err := aviation.LoadAircraft(); err != nil {
 			return err
@@ -68,6 +79,14 @@ func run(args []string) error {
 			return err
 		}
 		return cmdDistance(rest)
+	case "stats":
+		if err := aviation.LoadAircraft(); err != nil {
+			return err
+		}
+		if err := aviation.LoadAirports(); err != nil {
+			return err
+		}
+		return cmdStats(rest)
 	default:
 		printUsage()
 		return fmt.Errorf("unknown command %q", cmd)
@@ -75,25 +94,30 @@ func run(args []string) error {
 }
 
 func printUsage() {
-	fmt.Print(`aviation-cli — offline aircraft specs, airport lookup, and distance calculator
+	c := ui.New()
+	fmt.Printf(`%s — offline aircraft specs, airport lookup, and distance calculator
 
 Usage:
   aviation aircraft <model>              Show specs for an aircraft (e.g. "A350-900")
+  aviation search <query>                List every aircraft matching a query
   aviation compare <model1> <model2>     Compare two aircraft side by side
+  aviation manufacturers                 List manufacturers by aircraft count
   aviation range <model> [--from CODE]   Show an aircraft's range; with --from, list
                                           airports it could reach nonstop
   aviation airport <code>                Show airport info by IATA or ICAO code
   aviation distance <code1> <code2>      Great-circle distance between two airports
+  aviation stats                         Dataset overview: aircraft and airport counts
   aviation version                       Show CLI version
   aviation help                          Show this help
 
 Examples:
   aviation aircraft "A350-900"
+  aviation search 737
   aviation distance CPH JFK
   aviation airport CPH
   aviation compare "A320neo" "737 MAX 8"
   aviation range "787-9" --from CPH
-`)
+`, c.Bold("aviation-cli"))
 }
 
 func cmdAircraft(args []string) error {
@@ -106,6 +130,22 @@ func cmdAircraft(args []string) error {
 		return err
 	}
 	printAircraft(matches)
+	return nil
+}
+
+func cmdSearch(args []string) error {
+	if len(args) == 0 {
+		return fmt.Errorf("search requires a query, e.g. aviation search 737")
+	}
+	query := strings.Join(args, " ")
+	matches := aviation.FindAircraft(query)
+	if len(matches) == 0 {
+		fmt.Printf("No aircraft found matching %q\n", query)
+		return nil
+	}
+	printAircraftTable(matches)
+	c := ui.New()
+	fmt.Printf("\n%s\n", c.Dim(fmt.Sprintf("%d result(s)", len(matches))))
 	return nil
 }
 
@@ -174,6 +214,27 @@ func cmdRange(args []string) error {
 	return nil
 }
 
+func cmdStats(_ []string) error {
+	c := ui.New()
+	fmt.Println(c.Bold("Aircraft"))
+	fmt.Printf("  Total: %d\n", len(aviation.AllAircraft()))
+	fmt.Println()
+	fmt.Println(c.Bold("By manufacturer"))
+	printBarChart(c, aviation.CountByManufacturer())
+
+	fmt.Println()
+	fmt.Println(c.Bold("Airports"))
+	fmt.Printf("  Total: %d\n", aviation.TotalAirports())
+	fmt.Println()
+	fmt.Println(c.Bold("Top countries by airport count"))
+	countries := aviation.CountByCountry()
+	if len(countries) > 15 {
+		countries = countries[:15]
+	}
+	printBarChart(c, countries)
+	return nil
+}
+
 func cmdAirport(args []string) error {
 	if len(args) == 0 {
 		return fmt.Errorf("airport requires a code, e.g. aviation airport CPH")
@@ -223,7 +284,7 @@ func resolveOne(query string) (aviation.Aircraft, error) {
 		for _, m := range matches {
 			names = append(names, m.FullName())
 		}
-		return aviation.Aircraft{}, fmt.Errorf("%q matches multiple aircraft, be more specific:\n  %s", query, strings.Join(names, "\n  "))
+		return aviation.Aircraft{}, fmt.Errorf("%q matches multiple aircraft, be more specific (or run: aviation search %q):\n  %s", query, query, strings.Join(names, "\n  "))
 	}
 }
 
@@ -238,6 +299,16 @@ func printAircraft(a aviation.Aircraft) {
 	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Cruise:"), speedStr(a.MaxSpeed))
 	if a.Source != "" {
 		fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Source:"), c.Dim(a.Source))
+	}
+	tw.Flush()
+}
+
+func printAircraftTable(aircraft []aviation.Aircraft) {
+	c := ui.New()
+	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
+	for _, a := range aircraft {
+		fmt.Fprintf(tw, "%s\t%s\t%s\t%s passengers\t%s\n",
+			c.Badge(a.Manufacturer), c.Bold(a.Model), c.Dim(a.ICAO), intOrNA(a.PassengerCapacity), rangeStr(a.Range))
 	}
 	tw.Flush()
 }
@@ -261,6 +332,28 @@ func printAirport(a aviation.Airport) {
 	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("City:"), a.City)
 	fmt.Fprintf(tw, "%s\t%s\n", c.Dim("Country:"), c.Badge(a.Country))
 	fmt.Fprintf(tw, "%s\t%.4f, %.4f\n", c.Dim("Location:"), a.Latitude, a.Longitude)
+	tw.Flush()
+}
+
+// printBarChart renders labeled counts as a horizontal bar chart, longest bar first.
+func printBarChart(c ui.Colorizer, entries []aviation.CountEntry) {
+	if len(entries) == 0 {
+		return
+	}
+	max := entries[0].Count
+	const barWidth = 30
+	tw := tabwriter.NewWriter(os.Stdout, 0, 2, 2, ' ', 0)
+	for _, e := range entries {
+		barLen := 0
+		if max > 0 {
+			barLen = e.Count * barWidth / max
+		}
+		if barLen == 0 && e.Count > 0 {
+			barLen = 1
+		}
+		bar := c.Cyan(strings.Repeat("█", barLen))
+		fmt.Fprintf(tw, "  %s\t%s\t%d\n", c.Badge(e.Name), bar, e.Count)
+	}
 	tw.Flush()
 }
 
