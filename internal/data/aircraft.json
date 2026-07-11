@@ -1,0 +1,4806 @@
+{
+  "metadata": {
+    "description": "Curated aircraft specifications for Airbus, Boeing, Embraer, ATR, Bombardier (base models).",
+    "manufacturers": [
+      "AIRBUS",
+      "ATR",
+      "BOEING",
+      "BOMBARDIER",
+      "EMBRAER"
+    ],
+    "total_aircraft": 165,
+    "units": {
+      "range": "nautical_miles and kilometers (1 nm = 1.852 km)",
+      "max_speed": "knots and km_h (typical cruise; 1 kt = 1.852 km/h)",
+      "dimensions": "metres"
+    },
+    "notes": "range/speed set to null where no confident published figure was available. class/engine type/engine count come from the source ICAO dataset. passenger_capacity has been supplemented from public manufacturer/Wikipedia specifications using max exit-limit (high-density, single-class) seating figures, consistent with the convention already used for entries such as the A320 family. Remaining null values indicate aircraft that do not carry passengers in normal service: fighters/attack aircraft, bombers, tankers, AWACS/ISR platforms, pure freighters/conversions, agricultural aircraft, and military trainers. 777-8/777-9 figures reflect planned in-development specifications. Dimensions are only present where the source file provided them, otherwise null."
+  },
+  "aircraft": [
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A-300B2",
+      "icao": "A30B",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 345,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3400,
+        "kilometers": 6297
+      },
+      "max_speed": {
+        "knots": 484,
+        "km_h": 896
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A300"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A-300B4-600",
+      "icao": "A306",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 361,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 4150,
+        "kilometers": 7686
+      },
+      "max_speed": {
+        "knots": 484,
+        "km_h": 896
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A300"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A-300ST Beluga",
+      "icao": "A3ST",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 900,
+        "kilometers": 1667
+      },
+      "max_speed": {
+        "knots": 407,
+        "km_h": 754
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_Beluga"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A-310",
+      "icao": "A310",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 280,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5150,
+        "kilometers": 9538
+      },
+      "max_speed": {
+        "knots": 484,
+        "km_h": 896
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A310"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A-330-700 Beluga XL",
+      "icao": "A337",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 4000,
+        "kilometers": 7408
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_BelugaXL"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A318",
+      "icao": "A318",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Pratt & Whitney/CFM International",
+        "model": "PW6000A/CFM56-5B",
+        "name": "PW6000A/CFM56-5B",
+        "thrust": "106000"
+      },
+      "passenger_capacity": 136,
+      "dimensions": {
+        "length_m": 31.44,
+        "wingspan_m": 34.1,
+        "tail_height_m": 12.56
+      },
+      "range": {
+        "nautical_miles": 3100,
+        "kilometers": 5741
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A318"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A319",
+      "icao": "A319",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "International Aero Engines/CFM International",
+        "model": "IAE V2500/CFM56",
+        "name": "IAE V2500/CFM56",
+        "thrust": "100000"
+      },
+      "passenger_capacity": 160,
+      "dimensions": {
+        "length_m": 33.84,
+        "wingspan_m": 35.8,
+        "tail_height_m": 11.76
+      },
+      "range": {
+        "nautical_miles": 3700,
+        "kilometers": 6852
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A320_family"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A319neo",
+      "icao": "A19N",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Pratt & Whitney/CFM International",
+        "model": "PW1000G/CFM LEAP-1A",
+        "name": "PW1000G/CFM LEAP-1A",
+        "thrust": "107000"
+      },
+      "passenger_capacity": 160,
+      "dimensions": {
+        "length_m": 33.84,
+        "wingspan_m": 35.8,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3750,
+        "kilometers": 6945
+      },
+      "max_speed": {
+        "knots": 450,
+        "km_h": 833
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A320neo_family"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A320",
+      "icao": "A320",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "International Aero Engines/CFM International",
+        "model": "IAE V2500/CFM56-5",
+        "name": "IAE V2500/CFM56-5",
+        "thrust": "120000"
+      },
+      "passenger_capacity": 195,
+      "dimensions": {
+        "length_m": 37.57,
+        "wingspan_m": 35.8,
+        "tail_height_m": 11.76
+      },
+      "range": {
+        "nautical_miles": 3300,
+        "kilometers": 6112
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A320_family"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A320neo",
+      "icao": "A20N",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Pratt & Whitney/CFM International",
+        "model": "PW1000G/CFM LEAP-1A",
+        "name": "PW1000G/CFM LEAP-1A",
+        "thrust": "120600"
+      },
+      "passenger_capacity": 195,
+      "dimensions": {
+        "length_m": 37.57,
+        "wingspan_m": 35.8,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3400,
+        "kilometers": 6297
+      },
+      "max_speed": {
+        "knots": 450,
+        "km_h": 833
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A320neo_family"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A321",
+      "icao": "A321",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "International Aero Engines/CFM International",
+        "model": "IAE V2500A5/CFM56-5B",
+        "name": "IAE V2500A5/CFM56-5B",
+        "thrust": "147000"
+      },
+      "passenger_capacity": 236,
+      "dimensions": {
+        "length_m": 44.51,
+        "wingspan_m": 35.8,
+        "tail_height_m": 11.76
+      },
+      "range": {
+        "nautical_miles": 3200,
+        "kilometers": 5926
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A320_family"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A321neo",
+      "icao": "A21N",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Pratt & Whitney/CFM International",
+        "model": "PW1000G/CFM LEAP-1A",
+        "name": "PW1000G/CFM LEAP-1A",
+        "thrust": "147300"
+      },
+      "passenger_capacity": 240,
+      "dimensions": {
+        "length_m": 44.51,
+        "wingspan_m": 35.8,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 4000,
+        "kilometers": 7408
+      },
+      "max_speed": {
+        "knots": 450,
+        "km_h": 833
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A320neo_family"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A330-200",
+      "icao": "A332",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "General Electric/Pratt & Whitney/Rolls-Royce",
+        "model": "CF6-80E/PW4000/Trent 700",
+        "name": "GE CF6-80E/PW4000/RR Trent 700",
+        "thrust": "316000"
+      },
+      "passenger_capacity": 406,
+      "dimensions": {
+        "length_m": 58.82,
+        "wingspan_m": 60.3,
+        "tail_height_m": 17.39
+      },
+      "range": {
+        "nautical_miles": 7250,
+        "kilometers": 13427
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A330"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A330-300",
+      "icao": "A333",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "General Electric/Pratt & Whitney/Rolls-Royce",
+        "model": "CF6-80E/PW4000/Trent 700",
+        "name": "GE CF6-80E/PW4000/RR Trent 700",
+        "thrust": "316000"
+      },
+      "passenger_capacity": 440,
+      "dimensions": {
+        "length_m": 63.67,
+        "wingspan_m": 60.3,
+        "tail_height_m": 17.39
+      },
+      "range": {
+        "nautical_miles": 6350,
+        "kilometers": 11760
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A330"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A330-800neo",
+      "icao": "A338",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce",
+        "model": "Trent 7000",
+        "name": "RR Trent 7000",
+        "thrust": "324000"
+      },
+      "passenger_capacity": 406,
+      "dimensions": {
+        "length_m": 58.82,
+        "wingspan_m": 60.3,
+        "tail_height_m": 17.39
+      },
+      "range": {
+        "nautical_miles": 8150,
+        "kilometers": 15094
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A330neo"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A330-900neo",
+      "icao": "A339",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce",
+        "model": "Trent 7000",
+        "name": "RR Trent 7000",
+        "thrust": "324000"
+      },
+      "passenger_capacity": 406,
+      "dimensions": {
+        "length_m": 63.66,
+        "wingspan_m": 64,
+        "tail_height_m": 16.79
+      },
+      "range": {
+        "nautical_miles": 7200,
+        "kilometers": 13334
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A330neo"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A340-200",
+      "icao": "A342",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": "CFM International",
+        "model": "CFM56-5C",
+        "name": "CFM56-5C",
+        "thrust": "151240"
+      },
+      "passenger_capacity": 303,
+      "dimensions": {
+        "length_m": 59.39,
+        "wingspan_m": 60.3,
+        "tail_height_m": 17.03
+      },
+      "range": {
+        "nautical_miles": 6700,
+        "kilometers": 12408
+      },
+      "max_speed": {
+        "knots": 481,
+        "km_h": 891
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A340"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A340-300",
+      "icao": "A343",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": "CFM International",
+        "model": "CFM56-5C",
+        "name": "CFM56-5C",
+        "thrust": "151240"
+      },
+      "passenger_capacity": 335,
+      "dimensions": {
+        "length_m": 63.69,
+        "wingspan_m": 60.3,
+        "tail_height_m": 16.99
+      },
+      "range": {
+        "nautical_miles": 7400,
+        "kilometers": 13705
+      },
+      "max_speed": {
+        "knots": 481,
+        "km_h": 891
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A340"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A340-500",
+      "icao": "A345",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce",
+        "model": "Trent 553",
+        "name": "RR Trent 553",
+        "thrust": "275350"
+      },
+      "passenger_capacity": 313,
+      "dimensions": {
+        "length_m": 67.93,
+        "wingspan_m": 63.45,
+        "tail_height_m": 17.53
+      },
+      "range": {
+        "nautical_miles": 9000,
+        "kilometers": 16668
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A340"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A340-600",
+      "icao": "A346",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce",
+        "model": "Trent 556",
+        "name": "RR Trent 556",
+        "thrust": "275350"
+      },
+      "passenger_capacity": 380,
+      "dimensions": {
+        "length_m": 75.36,
+        "wingspan_m": 63.45,
+        "tail_height_m": 17.93
+      },
+      "range": {
+        "nautical_miles": 7900,
+        "kilometers": 14631
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A340"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A350-1000",
+      "icao": "A35K",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce",
+        "model": "Trent XWB",
+        "name": "RR Trent XWB",
+        "thrust": "374500"
+      },
+      "passenger_capacity": 387,
+      "dimensions": {
+        "length_m": 73.78,
+        "wingspan_m": 64.75,
+        "tail_height_m": 17.08
+      },
+      "range": {
+        "nautical_miles": 8700,
+        "kilometers": 16112
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A350"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A350-900",
+      "icao": "A359",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce",
+        "model": "Trent XWB",
+        "name": "RR Trent XWB",
+        "thrust": "374500"
+      },
+      "passenger_capacity": 325,
+      "dimensions": {
+        "length_m": 66.8,
+        "wingspan_m": 64.75,
+        "tail_height_m": 17.05
+      },
+      "range": {
+        "nautical_miles": 8100,
+        "kilometers": 15001
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A350"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A380",
+      "icao": "A388",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": "Rolls-Royce/Engine Alliance",
+        "model": "Trent 900/GP7000",
+        "name": "RR Trent 900/EA GP7000",
+        "thrust": "311000"
+      },
+      "passenger_capacity": 868,
+      "dimensions": {
+        "length_m": 72.72,
+        "wingspan_m": 79.75,
+        "tail_height_m": 24.09
+      },
+      "range": {
+        "nautical_miles": 8000,
+        "kilometers": 14816
+      },
+      "max_speed": {
+        "knots": 517,
+        "km_h": 957
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A380"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "A400M Atlas",
+      "icao": "A400",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": "Europrop International",
+        "model": "TP400-D6",
+        "name": "EP TP400-D6",
+        "thrust": "11000"
+      },
+      "passenger_capacity": 116,
+      "dimensions": {
+        "length_m": 45.1,
+        "wingspan_m": 42.4,
+        "tail_height_m": 14.7
+      },
+      "range": {
+        "nautical_miles": 3200,
+        "kilometers": 5926
+      },
+      "max_speed": {
+        "knots": 422,
+        "km_h": 782
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "C-212",
+      "icao": "C212",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 26,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1500,
+        "kilometers": 2778
+      },
+      "max_speed": {
+        "knots": 200,
+        "km_h": 370
+      },
+      "source": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "C-295",
+      "icao": "C295",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2500,
+        "kilometers": 4630
+      },
+      "max_speed": {
+        "knots": 260,
+        "km_h": 482
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_C295"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "CN-235",
+      "icao": "CN35",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 51,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2280,
+        "kilometers": 4223
+      },
+      "max_speed": {
+        "knots": 245,
+        "km_h": 454
+      },
+      "source": "https://en.wikipedia.org/wiki/CASA/IPTN_CN-235"
+    },
+    {
+      "manufacturer": "AIRBUS",
+      "model": "E-Fan",
+      "icao": "EFAN",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Electric",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_E-Fan"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-42-300",
+      "icao": "AT43",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 50,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 900,
+        "kilometers": 1667
+      },
+      "max_speed": {
+        "knots": 265,
+        "km_h": 491
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_42"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-42-400",
+      "icao": "AT44",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 50,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 840,
+        "kilometers": 1556
+      },
+      "max_speed": {
+        "knots": 265,
+        "km_h": 491
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_42"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-42-500",
+      "icao": "AT45",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 50,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 840,
+        "kilometers": 1556
+      },
+      "max_speed": {
+        "knots": 300,
+        "km_h": 556
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_42"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-42-600",
+      "icao": "AT46",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 50,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 716,
+        "kilometers": 1326
+      },
+      "max_speed": {
+        "knots": 300,
+        "km_h": 556
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_42"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-72-201",
+      "icao": "AT72",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 78,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 825,
+        "kilometers": 1528
+      },
+      "max_speed": {
+        "knots": 276,
+        "km_h": 511
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_72"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-72-211",
+      "icao": "AT73",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 78,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 900,
+        "kilometers": 1667
+      },
+      "max_speed": {
+        "knots": 276,
+        "km_h": 511
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_72"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-72-500",
+      "icao": "AT75",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 78,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 825,
+        "kilometers": 1528
+      },
+      "max_speed": {
+        "knots": 276,
+        "km_h": 511
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_72"
+    },
+    {
+      "manufacturer": "ATR",
+      "model": "ATR-72-600",
+      "icao": "AT76",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 78,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 825,
+        "kilometers": 1528
+      },
+      "max_speed": {
+        "knots": 276,
+        "km_h": 511
+      },
+      "source": "https://en.wikipedia.org/wiki/ATR_72"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "107",
+      "icao": "H46",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 25,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 144,
+        "km_h": 267
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_Vertol_CH-46_Sea_Knight"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "451 Scout",
+      "icao": "YL15",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 90,
+        "km_h": 167
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_YL-15_Scout"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "707-100",
+      "icao": "B701",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 189,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3000,
+        "kilometers": 5556
+      },
+      "max_speed": {
+        "knots": 500,
+        "km_h": 926
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_707"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "707-300",
+      "icao": "B703",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 219,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3735,
+        "kilometers": 6917
+      },
+      "max_speed": {
+        "knots": 500,
+        "km_h": 926
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_707"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "717-200",
+      "icao": "B712",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 134,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1430,
+        "kilometers": 2648
+      },
+      "max_speed": {
+        "knots": 438,
+        "km_h": 811
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_717"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "720",
+      "icao": "B720",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 167,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3680,
+        "kilometers": 6815
+      },
+      "max_speed": {
+        "knots": 545,
+        "km_h": 1009
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_720"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "727-100",
+      "icao": "B721",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 3,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 131,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1900,
+        "kilometers": 3519
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_727"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "727-100RE Super 27",
+      "icao": "R721",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 3,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 131,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Valsan_727"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "727-200",
+      "icao": "B722",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 3,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 189,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1900,
+        "kilometers": 3519
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_727"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "727-200RE Super 27",
+      "icao": "R722",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 3,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 189,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Valsan_727"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737 MAX 7",
+      "icao": "B37M",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 172,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3850,
+        "kilometers": 7130
+      },
+      "max_speed": {
+        "knots": 453,
+        "km_h": 839
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_MAX"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737 MAX 8",
+      "icao": "B38M",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 210,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3550,
+        "kilometers": 6575
+      },
+      "max_speed": {
+        "knots": 453,
+        "km_h": 839
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_MAX"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737 MAX 9",
+      "icao": "B39M",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 220,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3550,
+        "kilometers": 6575
+      },
+      "max_speed": {
+        "knots": 453,
+        "km_h": 839
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_MAX"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-200",
+      "icao": "B732",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 136,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2300,
+        "kilometers": 4260
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-300",
+      "icao": "B733",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 149,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2255,
+        "kilometers": 4176
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Classic"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-400",
+      "icao": "B734",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 168,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2060,
+        "kilometers": 3815
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Classic"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-500",
+      "icao": "B735",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 132,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2375,
+        "kilometers": 4398
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Classic"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-600",
+      "icao": "B736",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 149,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3235,
+        "kilometers": 5991
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-700",
+      "icao": "B737",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 149,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3010,
+        "kilometers": 5575
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-700 Wedgetail",
+      "icao": "E737",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 453,
+        "km_h": 839
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_AEW%26C"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-800",
+      "icao": "B738",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 189,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2935,
+        "kilometers": 5436
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-800 Poseidon",
+      "icao": "P8",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1200,
+        "kilometers": 2222
+      },
+      "max_speed": {
+        "knots": 440,
+        "km_h": 815
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "737-900",
+      "icao": "B739",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 220,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2950,
+        "kilometers": 5463
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-100",
+      "icao": "B741",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 550,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5300,
+        "kilometers": 9816
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-200",
+      "icao": "B742",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 550,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 6560,
+        "kilometers": 12149
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-300",
+      "icao": "B743",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 660,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 6700,
+        "kilometers": 12408
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-400 (domestic, no winglets)",
+      "icao": "B74D",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 568,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7260,
+        "kilometers": 13446
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747-400"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-400 (international, winglets)",
+      "icao": "B744",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 660,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7260,
+        "kilometers": 13446
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747-400"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-400LCF Dreamlifter",
+      "icao": "BLCF",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 4200,
+        "kilometers": 7778
+      },
+      "max_speed": {
+        "knots": 461,
+        "km_h": 854
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747_Large_Cargo_Freighter"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747-8",
+      "icao": "B748",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 605,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7730,
+        "kilometers": 14316
+      },
+      "max_speed": {
+        "knots": 495,
+        "km_h": 917
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747-8"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747SCA Shuttle Carrier",
+      "icao": "BSCA",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Shuttle_Carrier_Aircraft"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747SP",
+      "icao": "B74S",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 331,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5830,
+        "kilometers": 10797
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747SP"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "747SR",
+      "icao": "B74R",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 550,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 4820,
+        "kilometers": 8927
+      },
+      "max_speed": {
+        "knots": 490,
+        "km_h": 907
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_747"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "75 Kaydet",
+      "icao": "ST75",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 96,
+        "km_h": 178
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing-Stearman_Model_75"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "757-200",
+      "icao": "B752",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 239,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3915,
+        "kilometers": 7251
+      },
+      "max_speed": {
+        "knots": 458,
+        "km_h": 848
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "757-300",
+      "icao": "B753",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 295,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3400,
+        "kilometers": 6297
+      },
+      "max_speed": {
+        "knots": 458,
+        "km_h": 848
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "767-200",
+      "icao": "B762",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 290,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3900,
+        "kilometers": 7223
+      },
+      "max_speed": {
+        "knots": 459,
+        "km_h": 850
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_767"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "767-300",
+      "icao": "B763",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 350,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5980,
+        "kilometers": 11075
+      },
+      "max_speed": {
+        "knots": 459,
+        "km_h": 850
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_767"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "767-400",
+      "icao": "B764",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 375,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5625,
+        "kilometers": 10418
+      },
+      "max_speed": {
+        "knots": 459,
+        "km_h": 850
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_767"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "777-200",
+      "icao": "B772",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 440,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5240,
+        "kilometers": 9704
+      },
+      "max_speed": {
+        "knots": 482,
+        "km_h": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_777"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "777-200LR",
+      "icao": "B77L",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 440,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 8555,
+        "kilometers": 15844
+      },
+      "max_speed": {
+        "knots": 482,
+        "km_h": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_777"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "777-300",
+      "icao": "B773",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 550,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 6030,
+        "kilometers": 11168
+      },
+      "max_speed": {
+        "knots": 482,
+        "km_h": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_777"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "777-300ER",
+      "icao": "B77W",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 396,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7370,
+        "kilometers": 13649
+      },
+      "max_speed": {
+        "knots": 482,
+        "km_h": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_777"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "777-8",
+      "icao": "B778",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 395,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 8745,
+        "kilometers": 16196
+      },
+      "max_speed": {
+        "knots": 482,
+        "km_h": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_777X"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "777-9",
+      "icao": "B779",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 426,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7285,
+        "kilometers": 13492
+      },
+      "max_speed": {
+        "knots": 482,
+        "km_h": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_777X"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "787-10 Dreamliner",
+      "icao": "B78X",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 330,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 6330,
+        "kilometers": 11723
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "787-8 Dreamliner",
+      "icao": "B788",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 242,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7355,
+        "kilometers": 13621
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "787-9 Dreamliner",
+      "icao": "B789",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 290,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7565,
+        "kilometers": 14010
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "AH-64 Longbow Apache",
+      "icao": "H64",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 143,
+        "km_h": 265
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "AV-8 Harrier",
+      "icao": "HAR",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1200,
+        "kilometers": 2222
+      },
+      "max_speed": {
+        "knots": 570,
+        "km_h": 1056
+      },
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "B-17 Flying Fortress",
+      "icao": "B17",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2000,
+        "kilometers": 3704
+      },
+      "max_speed": {
+        "knots": 158,
+        "km_h": 293
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "B-29 Superfortress",
+      "icao": "B29",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3250,
+        "kilometers": 6019
+      },
+      "max_speed": {
+        "knots": 200,
+        "km_h": 370
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "B-52 Stratofortress",
+      "icao": "B52",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 8,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 8764,
+        "kilometers": 16231
+      },
+      "max_speed": {
+        "knots": 442,
+        "km_h": 819
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "BTX-1",
+      "icao": "BTX1",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing%E2%80%93Saab_T-7_Red_Hawk"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "C-135FR Stratotanker",
+      "icao": "K35R",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1500,
+        "kilometers": 2778
+      },
+      "max_speed": {
+        "knots": 460,
+        "km_h": 852
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "C-17 Globemaster 3",
+      "icao": "C17",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2420,
+        "kilometers": 4482
+      },
+      "max_speed": {
+        "knots": 450,
+        "km_h": 833
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "C-97 Stratofreighter",
+      "icao": "C97",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3300,
+        "kilometers": 6112
+      },
+      "max_speed": {
+        "knots": 260,
+        "km_h": 482
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_C-97_Stratofreighter"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "CH-47 Chinook",
+      "icao": "H47",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 160,
+        "km_h": 296
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Canso",
+      "icao": "CAT",
+      "aircraft_class": "Amphibian",
+      "engines": {
+        "count": 2,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2350,
+        "kilometers": 4352
+      },
+      "max_speed": {
+        "knots": 108,
+        "km_h": 200
+      },
+      "source": "https://en.wikipedia.org/wiki/Consolidated_PBY_Catalina"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Defender",
+      "icao": "H500",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 1,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 130,
+        "km_h": 241
+      },
+      "source": "https://en.wikipedia.org/wiki/MD_Helicopters_MD_500_Defender"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "E-3A (CFM56) Sentry",
+      "icao": "E3CF",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 420,
+        "km_h": 778
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "E-6 Mercury",
+      "icao": "E6",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 455,
+        "km_h": 843
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_E-6_Mercury"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "E-767",
+      "icao": "E767",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 425,
+        "km_h": 787
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_E-767"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Eagle",
+      "icao": "F15",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2400,
+        "kilometers": 4445
+      },
+      "max_speed": {
+        "knots": 570,
+        "km_h": 1056
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Explorer",
+      "icao": "EXPL",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 7,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 125,
+        "km_h": 232
+      },
+      "source": "https://en.wikipedia.org/wiki/MD_Helicopters_MD_Explorer"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Goshawk",
+      "icao": "HAWK",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 700,
+        "kilometers": 1296
+      },
+      "max_speed": {
+        "knots": 540,
+        "km_h": 1000
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_T-45_Goshawk"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Growler",
+      "icao": "F18S",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1275,
+        "kilometers": 2361
+      },
+      "max_speed": {
+        "knots": 570,
+        "km_h": 1056
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_EA-18G_Growler"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "Hornet",
+      "icao": "F18H",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1275,
+        "kilometers": 2361
+      },
+      "max_speed": {
+        "knots": 570,
+        "km_h": 1056
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "JE-3 Sentry",
+      "icao": "E3TF",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 420,
+        "km_h": 778
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "KC-135E Stratotanker",
+      "icao": "K35E",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1500,
+        "kilometers": 2778
+      },
+      "max_speed": {
+        "knots": 460,
+        "km_h": 852
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "KE-3",
+      "icao": "KE3",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 460,
+        "km_h": 852
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-10",
+      "icao": "DC10",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 3,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3800,
+        "kilometers": 7038
+      },
+      "max_speed": {
+        "knots": 473,
+        "km_h": 876
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-10"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-11",
+      "icao": "MD11",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 3,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 410,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 6725,
+        "kilometers": 12455
+      },
+      "max_speed": {
+        "knots": 473,
+        "km_h": 876
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-11"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-520N",
+      "icao": "MD52",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 1,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 5,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 133,
+        "km_h": 246
+      },
+      "source": "https://en.wikipedia.org/wiki/MD_Helicopters_MD_520N"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-600N",
+      "icao": "MD60",
+      "aircraft_class": "Helicopter",
+      "engines": {
+        "count": 1,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 6,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 136,
+        "km_h": 252
+      },
+      "source": "https://en.wikipedia.org/wiki/MD_Helicopters_MD_600N"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-81",
+      "icao": "MD81",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 172,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1800,
+        "kilometers": 3334
+      },
+      "max_speed": {
+        "knots": 438,
+        "km_h": 811
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-82",
+      "icao": "MD82",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 172,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2050,
+        "kilometers": 3797
+      },
+      "max_speed": {
+        "knots": 438,
+        "km_h": 811
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-83",
+      "icao": "MD83",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 172,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2500,
+        "kilometers": 4630
+      },
+      "max_speed": {
+        "knots": 438,
+        "km_h": 811
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-87",
+      "icao": "MD87",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 130,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2900,
+        "kilometers": 5371
+      },
+      "max_speed": {
+        "knots": 438,
+        "km_h": 811
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-88",
+      "icao": "MD88",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 172,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2050,
+        "kilometers": 3797
+      },
+      "max_speed": {
+        "knots": 438,
+        "km_h": 811
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "MD-90",
+      "icao": "MD90",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 172,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2400,
+        "kilometers": 4445
+      },
+      "max_speed": {
+        "knots": 437,
+        "km_h": 809
+      },
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-90"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "NC-135",
+      "icao": "C135",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 460,
+        "km_h": 852
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_C-135_Stratolifter"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "TC-135",
+      "icao": "R135",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 4,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 460,
+        "km_h": 852
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_C-135_Stratolifter"
+    },
+    {
+      "manufacturer": "BOEING",
+      "model": "X-32",
+      "icao": "X32",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Boeing_X-32"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "BD-100 Challenger 300",
+      "icao": "CL30",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 9,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3100,
+        "kilometers": 5741
+      },
+      "max_speed": {
+        "knots": 459,
+        "km_h": 850
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_Challenger_300"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "BD-100 Challenger 350",
+      "icao": "CL35",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 10,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3200,
+        "kilometers": 5926
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_Challenger_300"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "BD-500 CSeries CS100",
+      "icao": "BCS1",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 133,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3400,
+        "kilometers": 6297
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A220"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "BD-500 CSeries CS300",
+      "icao": "BCS3",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 160,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3350,
+        "kilometers": 6204
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Airbus_A220"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "BD-700 Global 5000",
+      "icao": "GL5T",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 16,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 5200,
+        "kilometers": 9630
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_Global_Express"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "BD-700 Global 7000",
+      "icao": "GL7T",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 19,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 7700,
+        "kilometers": 14260
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_Global_7500"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "CL-600 Challenger 650",
+      "icao": "CL60",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 12,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 4000,
+        "kilometers": 7408
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_Challenger_600_series"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "E-11",
+      "icao": "GLEX",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 6000,
+        "kilometers": 11112
+      },
+      "max_speed": {
+        "knots": 488,
+        "km_h": 904
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_Global_Express"
+    },
+    {
+      "manufacturer": "BOMBARDIER",
+      "model": "Regional Jet CRJ-1000",
+      "icao": "CRJX",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 104,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1622,
+        "kilometers": 3004
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Bombardier_CRJ700_series"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "170",
+      "icao": "E170",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 78,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2150,
+        "kilometers": 3982
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "175 (long wing)",
+      "icao": "E75L",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 88,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2200,
+        "kilometers": 4074
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "175 (short wing)",
+      "icao": "E75S",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 88,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2200,
+        "kilometers": 4074
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "190",
+      "icao": "E190",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 114,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2450,
+        "kilometers": 4537
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "195",
+      "icao": "E195",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 124,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2300,
+        "kilometers": 4260
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "A-1",
+      "icao": "AMX",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1750,
+        "kilometers": 3241
+      },
+      "max_speed": {
+        "knots": 594,
+        "km_h": 1100
+      },
+      "source": "https://en.wikipedia.org/wiki/AMX_International_AMX"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "A-27 Tucano",
+      "icao": "TUCA",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1145,
+        "kilometers": 2121
+      },
+      "max_speed": {
+        "knots": 222,
+        "km_h": 411
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "A-29",
+      "icao": "E314",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 720,
+        "kilometers": 1333
+      },
+      "max_speed": {
+        "knots": 320,
+        "km_h": 593
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "AT-26 Xavante",
+      "icao": "M326",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1140,
+        "kilometers": 2111
+      },
+      "max_speed": {
+        "knots": 468,
+        "km_h": 867
+      },
+      "source": "https://en.wikipedia.org/wiki/Aermacchi_MB-326"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Bandeirante",
+      "icao": "E110",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 21,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1000,
+        "kilometers": 1852
+      },
+      "max_speed": {
+        "knots": 220,
+        "km_h": 407
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_EMB_110_Bandeirante"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Brasilia",
+      "icao": "E120",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 30,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 800,
+        "kilometers": 1482
+      },
+      "max_speed": {
+        "knots": 300,
+        "km_h": 556
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_EMB_120_Brasilia"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "C-99",
+      "icao": "E145",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1550,
+        "kilometers": 2871
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_ERJ_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Carioca",
+      "icao": "P28B",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 3,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-28_Cherokee"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Carioquinha",
+      "icao": "P28A",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 3,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-28_Cherokee"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Corisco",
+      "icao": "P28R",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 3,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-28R_Cherokee_Arrow"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Corisco 2",
+      "icao": "P28T",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 3,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-28R_Cherokee_Arrow"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "EC-9 Xingu",
+      "icao": "E121",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Turboprop/Turboshaft",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 7,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1150,
+        "kilometers": 2130
+      },
+      "max_speed": {
+        "knots": 232,
+        "km_h": 430
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_EMB_121_Xingu"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "EMB-135BJ Legacy 600",
+      "icao": "E35L",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 13,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3400,
+        "kilometers": 6297
+      },
+      "max_speed": {
+        "knots": 430,
+        "km_h": 796
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_Legacy_600"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "EMB-505 Phenom 300",
+      "icao": "E55P",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 8,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2010,
+        "kilometers": 3723
+      },
+      "max_speed": {
+        "knots": 453,
+        "km_h": 839
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_Phenom_300"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "EMB-545 Legacy 450",
+      "icao": "E545",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 9,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2900,
+        "kilometers": 5371
+      },
+      "max_speed": {
+        "knots": 440,
+        "km_h": 815
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_Legacy_450"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "EMB-550 Legacy 500",
+      "icao": "E550",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 12,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3125,
+        "kilometers": 5788
+      },
+      "max_speed": {
+        "knots": 440,
+        "km_h": 815
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_Legacy_500"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "EMB-711ST Corisco 2 Turbo",
+      "icao": "P28U",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 3,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-28R_Cherokee_Arrow"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "ERJ-135",
+      "icao": "E135",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 37,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1750,
+        "kilometers": 3241
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_ERJ_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "ERJ-145XR",
+      "icao": "E45X",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 50,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2000,
+        "kilometers": 3704
+      },
+      "max_speed": {
+        "knots": 447,
+        "km_h": 828
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_ERJ_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "ERJ-190-300",
+      "icao": "E290",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 114,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2850,
+        "kilometers": 5278
+      },
+      "max_speed": {
+        "knots": 448,
+        "km_h": 830
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_E2_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "ERJ-190-400",
+      "icao": "E295",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 146,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 2450,
+        "kilometers": 4537
+      },
+      "max_speed": {
+        "knots": 448,
+        "km_h": 830
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_E2_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "ERJ-190-500",
+      "icao": "E275",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 90,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 448,
+        "km_h": 830
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_E2_family"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Ipanema",
+      "icao": "IPAN",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 105,
+        "km_h": 194
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_EMB_202_Ipanema"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "KC-390",
+      "icao": "KC39",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 3400,
+        "kilometers": 6297
+      },
+      "max_speed": {
+        "knots": 470,
+        "km_h": 870
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Lance 2",
+      "icao": "P32T",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 5,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-32R"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Minuano",
+      "icao": "PA32",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 5,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 146,
+        "km_h": 270
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-32_Cherokee_Six"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Navajo",
+      "icao": "PA31",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 6,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1011,
+        "kilometers": 1872
+      },
+      "max_speed": {
+        "knots": 196,
+        "km_h": 363
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-31_Navajo"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "PA-25 Pawnee",
+      "icao": "PA25",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": null,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": 108,
+        "km_h": 200
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-25_Pawnee"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Phenom 100",
+      "icao": "E50P",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Jet",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 6,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 1178,
+        "kilometers": 2182
+      },
+      "max_speed": {
+        "knots": 380,
+        "km_h": 704
+      },
+      "source": "https://en.wikipedia.org/wiki/Embraer_Phenom_100"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Seneca",
+      "icao": "PA34",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 2,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 5,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": 792,
+        "kilometers": 1467
+      },
+      "max_speed": {
+        "knots": 176,
+        "km_h": 326
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-34_Seneca"
+    },
+    {
+      "manufacturer": "EMBRAER",
+      "model": "Sertanejo",
+      "icao": "P32R",
+      "aircraft_class": "Landplane",
+      "engines": {
+        "count": 1,
+        "type": "Piston",
+        "manufacturer": null,
+        "model": null,
+        "name": null,
+        "thrust": null
+      },
+      "passenger_capacity": 5,
+      "dimensions": {
+        "length_m": null,
+        "wingspan_m": null,
+        "tail_height_m": null
+      },
+      "range": {
+        "nautical_miles": null,
+        "kilometers": null
+      },
+      "max_speed": {
+        "knots": null,
+        "km_h": null
+      },
+      "source": "https://en.wikipedia.org/wiki/Piper_PA-32R"
+    }
+  ]
+}
